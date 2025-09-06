@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Us | NovaPetro Capital Inc.</title>
+  <meta name="description" content="Get in touch with NovaPetro Capital Inc. — Canada's premier private oil investment firm. Contact us for inquiries, partnerships, and investor proposals." />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --accent: #EFC804;
+      --bg: #fff;
+      --dark: #111;
+      --text: #000;
+      --sub: #5E5E5E;
+      --radius: 14px;
+      --max-width: 1200px;
+      --shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+      --section-padding: clamp(60px, 6vw, 100px);
+      --transition: all 0.3s ease;
+    }
+
+    /* Reset */
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: "Poppins", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; display: block; border-radius: var(--radius); }
+    a { text-decoration: none; color: inherit; }
+    .container { max-width: var(--max-width); margin: 0 auto; padding: 0 20px; }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(8px);
+      box-shadow: var(--shadow);
+      border-bottom: 1px solid rgba(0,0,0,0.08);
+      z-index: 1000;
+    }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 1.1rem;
+      font-family: "Montserrat", sans-serif;
+    }
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background: radial-gradient(circle at 20% 20%, #FFE676, var(--accent));
+      box-shadow: 0 4px 14px rgba(239, 200, 4, 0.5);
+    }
+    nav.menu { display: none; gap: 1.5rem; font-weight: 600; }
+    nav.menu a { transition: var(--transition); opacity: 0.85; }
+    nav.menu a:hover { opacity: 1; color: var(--accent); }
+    .btn-nav {
+      background: linear-gradient(135deg, #ffe676, var(--accent));
+      padding: 10px 22px;
+      border-radius: 999px;
+      font-weight: 600;
+      color: #111;
+      box-shadow: 0 5px 16px rgba(239,200,4,0.3);
+      transition: var(--transition);
+    }
+    .btn-nav:hover { transform: translateY(-2px); }
+
+    /* Back Button for Mobile */
+    .back-home {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 22px;
+      background: #111;
+      color: #fff;
+      border-radius: 999px;
+      font-weight: 600;
+      transition: var(--transition);
+    }
+    .back-home:hover {
+      background: var(--accent);
+      color: #111;
+    }
+
+    @media(min-width: 992px) {
+      nav.menu { display: flex; }
+    }
+
+    /* Hero */
+    .hero {
+      background: url("https://images.unsplash.com/photo-1549921296-3fc8b4f64a07?q=80&w=2000") center/cover no-repeat;
+      height: 50vh;
+      min-height: 350px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+      position: relative;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.55);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 700px;
+    }
+    .hero-content h1 {
+      font-size: clamp(1.8rem, 4vw, 3rem);
+      font-family: "Montserrat", sans-serif;
+      margin-bottom: 10px;
+    }
+    .hero-content p { opacity: 0.85; font-size: 1.1rem; }
+
+    /* Contact Section */
+    .contact-grid {
+      display: grid;
+      gap: 24px;
+      margin-top: 30px;
+    }
+    @media(min-width: 768px) {
+      .contact-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    .contact-info {
+      background: #fff;
+      padding: 20px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .contact-info h3 {
+      font-family: "Montserrat", sans-serif;
+      margin-bottom: 12px;
+    }
+    .contact-info p { color: var(--sub); margin-bottom: 10px; }
+
+    /* Form */
+    form {
+      background: #fff;
+      padding: 20px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    form input, form textarea {
+      padding: 12px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-family: "Poppins", sans-serif;
+      transition: var(--transition);
+    }
+    form input:focus, form textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px rgba(239,200,4,0.3);
+    }
+    form button {
+      padding: 12px;
+      background: linear-gradient(135deg, #ffe676, var(--accent));
+      border: none;
+      border-radius: 999px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    form button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(239,200,4,0.3);
+    }
+
+    /* Download Button */
+    .btn-download {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 14px 28px;
+      background: linear-gradient(135deg, #ffe676, var(--accent));
+      border-radius: 999px;
+      font-weight: 700;
+      color: #111;
+      box-shadow: 0 6px 18px rgba(239,200,4,0.3);
+      transition: var(--transition);
+    }
+    .btn-download:hover {
+      transform: translateY(-3px);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--dark);
+      color: #ccc;
+      padding-top: var(--section-padding);
+      margin-top: 60px;
+    }
+
+    
+    .f-grid {
+      display: grid;
+      gap: 24px;
+    }
+    @media(min-width: 768px) {
+      .f-grid { grid-template-columns: 1.2fr 1fr 1fr; }
+    }
+    .f-links a {
+      display: block;
+      color: #ccc;
+      opacity: 0.85;
+      margin-bottom: 8px;
+    }
+    .f-links a:hover { opacity: 1; color: var(--accent); }
+    .footbar {
+      margin-top: 20px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding: 16px 0;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <!-- <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark"></span> NovaPetro Capital Inc.
+      </a>
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="statistics.html">Statistics</a>
+        <a href="contact.html" style="color:var(--accent)">Contact</a>
+        <a class="btn-nav" href="partner.html">Become a Partner</a>
+      </nav>
+    </div>
+  </header> -->
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Contact NovaPetro Capital Inc.</h1>
+      <p>Get in touch with us for inquiries, partnerships, and investment opportunities.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section>
+    <div class="container contact-grid">
+      <!-- Contact Info -->
+      <div class="contact-info">
+        <h3>Our Office</h3>
+        <p>📍 250 Yonge Street, Suite 2201, Toronto, ON M5B 2L7, Canada</p>
+        <p>📞 +1 (416) 555-1234</p>
+        <p>📧 invest@novapetro.ca</p>
+        <!-- <a href="files/NovaPetro-Investor-Proposal.pdf" download class="btn-download">
+          Download Investor Proposal
+        </a> -->
+      </div>
+
+      <!-- Contact Form -->
+      <form>
+        <h3>Send Us a Message</h3>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <input type="text" placeholder="Subject" required />
+        <textarea rows="5" placeholder="Your Message..." required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- BACK TO HOME -->
+  <div class="container" style="margin-top:30px; text-align:center;">
+    <a href="index2.html" class="back-home">← Back to Home</a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container f-grid">
+      <div>
+        <div class="footer-logo"><img src="WhatsApp_Image_2025-09-04_at_10.55.08_d66d6f22-removebg-preview.png"></div>
+        <small>Private oil investment partnerships across Alberta & Saskatchewan, focused on disciplined growth and predictable cash flows.</small>
+      </div>
+      <div>
+        <b>Quick Links</b>
+        <div class="f-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="statistics.html">Statistics</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div>
+        <b>Contact</b>
+        <div class="f-links">
+          <a href="mailto:invest@novapetro.ca">invest@novapetro.ca</a>
+          <a href="tel:+14165551234">+1 (416) 555-1234</a>
+          <small>Toronto Office: 100 King St W, Suite 5600, Toronto, ON M5X 1C9</small>
+        </div>
+      </div>
+    </div>
+    <div class="footbar">© 2025 NovaPetro Capital Inc. | All Rights Reserved</div>
+  </footer>
+</body>
+</html>
